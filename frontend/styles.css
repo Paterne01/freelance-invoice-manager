@@ -1,0 +1,29 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  margin-bottom: 2rem;
+}
+
+.card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: none;
+}
+
+.badge {
+  font-size: 0.875rem;
+}
+
+.modal {
+  display: block;
+}
+
+.modal-backdrop {
+  opacity: 0.5;
+}
+
+.table th {
+  background-color: #f1f1f1;
+}
